@@ -1,4 +1,4 @@
-# Distributed Systems – Assignment 1
+# Distributed Systems
 
 ## Overview
 This assignment introduces Go, RESTful APIs, cloud deployment, and basic performance testing.  
